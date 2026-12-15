@@ -1,5 +1,5 @@
 
-/* Document-led Jabalpur home-bakery content */
+/* Bakery content section styles - anonymized portfolio copy */
 .jbp-trust-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;padding:15px clamp(18px,5vw,70px);background:#fffaf6;border-top:1px solid #f0dce1;border-bottom:1px solid #f0dce1}
 .jbp-trust-pill{display:flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid #eed8df;border-radius:999px;background:#fffdfb;color:#6f2335;font-size:9px;font-weight:700;letter-spacing:.035em}
 .jbp-trust-pill b{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#f8e6ec;color:#8b1d35;font-size:10px}
